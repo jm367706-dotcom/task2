@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Signin</string>
+    <string name="signin_et">Email or mobile number</string>
+    <string name="name">Name</string>
+    <string name="signin_pass">Password</string>
+    <string name="signup">Create Account</string>
+    <string name="up">Sign Up</string>
+    <string name="have_account">Already Have Account? </string>
+    <string name="have_no_account">Have No Account? </string>
+    <string name="home">Home</string>
+    <string name="category">Category</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="address">Address</string>
+
+
+</resources>
